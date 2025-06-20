@@ -663,7 +663,7 @@ Value,Amount,ProductCategory,TransactionStatus,AmountLoan,IsFinalPayBack,IsThird
 14000.0,-14000.0,airtime,True,8570.0,True,True,False,3,0,False,14910.0
 3000.0,-3000.0,airtime,True,3285.0,True,True,False,0,0,False,3285.0
 1000.0,-1000.0,airtime,True,1125.0,True,True,False,0,0,False,1125.0
-5150.0,-5150.0,airtime,False,5614.0,True,False,False,0,0,False,5614.0
+5150.0,-5150.0,airtime,True,5614.0,True,False,False,0,0,False,5614.0
 192000.0,-192000.0,retail,True,192000.0,True,True,True,0,0,True,192000.0
 1000.0,-1000.0,airtime,True,1085.0,True,True,False,0,0,False,1085.0
 2000.0,-2000.0,airtime,True,2550.0,True,True,False,0,0,True,2550.0
@@ -833,7 +833,7 @@ Value,Amount,ProductCategory,TransactionStatus,AmountLoan,IsFinalPayBack,IsThird
 3500.0,-3500.0,tv,True,1620.0,True,True,False,1,0,False,3675.0
 2000.0,-2000.0,airtime,True,2140.0,True,True,False,0,0,False,2140.0
 11330.0,-11000.0,tv,True,15350.0,True,True,False,0,0,True,15350.0
-515.0,-515.0,airtime,False,544.0,True,False,False,0,0,False,544.0
+515.0,-515.0,airtime,True,544.0,True,False,False,0,0,False,544.0
 2000.0,-2000.0,airtime,True,2160.0,True,True,False,0,0,False,2160.0
 3000.0,-3000.0,airtime,True,3120.0,True,True,False,0,0,False,3120.0
 4000.0,-4000.0,airtime,True,4160.0,True,True,False,0,0,False,4160.0
@@ -1095,9 +1095,9 @@ Value,Amount,ProductCategory,TransactionStatus,AmountLoan,IsFinalPayBack,IsThird
 2000.0,-2000.0,airtime,True,2510.0,True,True,False,0,0,True,2510.0
 2000.0,-2000.0,airtime,True,2390.0,True,True,False,0,0,True,2390.0
 2000.0,-2000.0,data_bundles,True,2080.0,True,True,False,0,0,False,2080.0
-10000.0,-10000.0,airtime,False,10016.0,True,False,False,0,0,False,10700.0
-10000.0,-10000.0,airtime,False,584.0,True,False,False,1,0,False,10700.0
-10000.0,-10000.0,airtime,False,100.0,True,False,False,2,0,False,10700.0
+10000.0,-10000.0,airtime,True,10016.0,True,False,False,0,0,False,10700.0
+10000.0,-10000.0,airtime,True,584.0,True,False,False,1,0,False,10700.0
+10000.0,-10000.0,airtime,True,100.0,True,False,False,2,0,False,10700.0
 500.0,-500.0,data_bundles,True,575.0,True,True,False,0,0,False,575.0
 14000.0,-14000.0,airtime,True,600.0,False,True,False,0,0,False,16730.0
 14000.0,-14000.0,airtime,True,16130.0,True,True,False,1,0,True,16730.0
